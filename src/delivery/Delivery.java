@@ -28,8 +28,11 @@ public abstract class Delivery implements Serializable, Trackable {
     @Override
     public String toString() {
         return String.format("%s | %s | Cost: %.1f | Priority: %d | Status: %s",
-                deliveryId, getClass().getSimpleName().replace("Delivery", ""),
-                calculateCost(), getPriority(), status);
+                deliveryId,
+                getClass().getSimpleName().replace("Delivery", ""),
+                calculateCost(),
+                getPriority(),
+                status);
     }
 
     public String getDeliveryId() {

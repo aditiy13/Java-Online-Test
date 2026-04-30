@@ -6,8 +6,12 @@ public enum DeliveryStatus {
     DELIVERED;
 
     public boolean canTransitionTo(DeliveryStatus newStatus) {
-        if (this == CREATED && newStatus == IN_TRANSIT) return true;
-        if (this == IN_TRANSIT && newStatus == DELIVERED) return true;
+        if (this == CREATED && newStatus == IN_TRANSIT) {
+            return true;
+        }
+        if (this == IN_TRANSIT && newStatus == DELIVERED) {
+            return true;
+        }
         return false;
     }
 }
