@@ -1,0 +1,17 @@
+===== HOTEL BILL REPORT =====
+
+Guest: Rahul
+Room Type: STANDARD
+Days Stayed: 3
+Total Bill: ₹6000
+
+Guest: Ananya
+Room Type: DELUXE
+Days Stayed: 2
+Total Bill: ₹8000
+
+Guest: Vikram
+Room Type: SUITE
+Days Stayed: 5
+Total Bill: ₹35000
+
